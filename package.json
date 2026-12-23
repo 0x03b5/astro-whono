@@ -14,7 +14,7 @@
   "type": "module",
   "packageManager": "pnpm@10.15.1",
   "engines": {
-    "node": ">=22.22.0"
+    "node": ">=22.23.4"
   },
   "scripts": {
     "dev": "astro dev",
@@ -40,20 +40,20 @@
     "smoke:cloud-images": "node ./scripts/smoke-admin-image-cloud.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@aws-sdk/client-s3": "^3.1106.0",
     "@lucide/astro": "^1.28.0",
-    "astro": "^7.1.6",
+    "astro": "^7.5.3",
     "github-slugger": "^2.0.0",
-    "mermaid": "11.15.0",
+    "mermaid": "11.17.2",
     "sharp": "0.35.5",
     "yaml": "2.8.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.8",
-    "@astrojs/markdown-remark": "^7.2.2",
-    "@astrojs/svelte": "^9.0.1",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/svelte": "^9.1.7",
     "@codemirror/commands": "^6.10.3",
     "@codemirror/lang-markdown": "^6.5.0",
     "@codemirror/language": "^6.12.3",
@@ -68,8 +68,9 @@
     "@types/node": "^22.0.0",
     "emoji-picker-element": "^1.29.1",
     "emoji-picker-element-data": "^1.8.0",
+    "esbuild": "^0.28.2",
     "fflate": "^0.8.3",
-    "katex": "^0.16.47",
+    "katex": "0.18.10",
     "rehype-katex": "^7.0.1",
     "rehype-raw": "^7.0.0",
     "rehype-sanitize": "^6.0.0",
@@ -85,7 +86,7 @@
     "unified": "^11.0.5",
     "unist-util-visit": "^5.0.0",
     "vfile": "^6.0.3",
-    "vitest": "^4.1.2"
+    "vitest": "^4.1.12"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
@@ -95,9 +96,12 @@
     "overrides": {
       "ajv": "8.18.0",
       "anymatch>picomatch": "2.3.2",
-      "fast-uri": "3.1.5",
-      "fast-xml-parser": "5.7.0",
+      "css-what@7": "8.1.0",
+      "domutils@3": "4.1.2",
+      "fast-uri": "3.1.9",
+      "fast-xml-parser": "5.12.1",
       "h3": "1.15.9",
+      "katex@0.16": "$katex",
       "postcss": "8.5.26",
       "rollup": "4.59.0",
       "source-map-js": "1.2.2",

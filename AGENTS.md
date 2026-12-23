@@ -8,7 +8,7 @@ This repo was forked from `astro-whono` and is being converted into a personal b
 
 - This is an Astro 7 static blog/theme with local development admin tools.
 - Package manager: pnpm 10.15.1. Keep `pnpm-lock.yaml` in sync when dependency changes are intentional.
-- Node requirement: `>=22.22.0`. `.nvmrc` currently records `22.22.0`, but local toolchains may use mise or another manager.
+- Node requirement: `>=22.23.4`. `.nvmrc` currently records `22.24.0`, but local toolchains may use mise or another manager.
 - Main configuration entry points:
   - `site.config.mjs` for legacy/default site values and pagination constants.
   - `src/content.config.ts` for Astro Content Collections schemas.

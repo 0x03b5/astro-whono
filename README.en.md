@@ -20,7 +20,7 @@ The project is built with Astro and forked from [cxro/astro-whono](https://githu
 
 Requirements:
 
-- Node.js `>=22.22.0`
+- Node.js `>=22.23.4`
 - pnpm `10.15.1`
 
 Common commands:
