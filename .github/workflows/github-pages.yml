@@ -37,13 +37,14 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Configure Pages
+        id: pages
         uses: actions/configure-pages@v5
 
       - name: Build
         run: pnpm run build
         env:
-          SITE_URL: https://zephyrcicd.github.io/astro-whono
-          SITE_BASE: /astro-whono
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

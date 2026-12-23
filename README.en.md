@@ -93,7 +93,7 @@ Recommended build settings:
 Recommended production environment variable:
 
 ```text
-SITE_URL=https://blog.zephyrcicd.com
+SITE_URL=https://blog.0x03b5.com
 ```
 
 Do not add a trailing `/` to `SITE_URL`. It is used for canonical URLs, Open Graph URLs, RSS links, sitemap generation, and the Sitemap line in `robots.txt`. Without it, the site can still build, but SEO/share metadata will use fallback behavior.
@@ -101,7 +101,7 @@ Do not add a trailing `/` to `SITE_URL`. It is used for canonical URLs, Open Gra
 GitHub Pages project-site deployment uses:
 
 ```text
-SITE_URL=https://zephyrcicd.github.io/astro-whono
+SITE_URL=https://0x03b5.github.io/astro-whono
 SITE_BASE=/astro-whono
 ```
 
@@ -113,8 +113,8 @@ SITE_BASE=/astro-whono
 - Before release, when absolute-link artifacts need verification:
 
 ```bash
-SITE_URL=https://blog.zephyrcicd.com pnpm run build
-SITE_URL=https://blog.zephyrcicd.com pnpm run check:prod-artifacts
+SITE_URL=https://blog.0x03b5.com pnpm run build
+SITE_URL=https://blog.0x03b5.com pnpm run check:prod-artifacts
 ```
 
 ## Source and License

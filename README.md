@@ -93,7 +93,7 @@ pnpm run ci
 生产环境建议设置：
 
 ```text
-SITE_URL=https://blog.zephyrcicd.com
+SITE_URL=https://blog.0x03b5.com
 ```
 
 `SITE_URL` 不要以 `/` 结尾。它用于生成 canonical、Open Graph URL、RSS 链接、sitemap 和 `robots.txt` 中的 Sitemap 行。未设置时站点仍可构建，但 SEO/分享相关链接会使用占位行为。
@@ -101,7 +101,7 @@ SITE_URL=https://blog.zephyrcicd.com
 GitHub Pages 项目站部署使用：
 
 ```text
-SITE_URL=https://zephyrcicd.github.io/astro-whono
+SITE_URL=https://0x03b5.github.io/astro-whono
 SITE_BASE=/astro-whono
 ```
 
@@ -113,8 +113,8 @@ SITE_BASE=/astro-whono
 - 发布前如需检查绝对链接产物：
 
 ```bash
-SITE_URL=https://blog.zephyrcicd.com pnpm run build
-SITE_URL=https://blog.zephyrcicd.com pnpm run check:prod-artifacts
+SITE_URL=https://blog.0x03b5.com pnpm run build
+SITE_URL=https://blog.0x03b5.com pnpm run check:prod-artifacts
 ```
 
 ## 来源与许可
