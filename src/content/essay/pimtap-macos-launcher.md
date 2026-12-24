@@ -13,11 +13,11 @@ draft: false
 archive: true
 ---
 
-这篇文章刚发出来的时候，第一段里还有一句「要截图，我还在用 HapiGo」。
+这篇文章刚发出来时，我还在说「要截图，我还在用 HapiGo」。
 
-才过了半天，我做的 Mac 启动器 [PimTap](https://pimtap-website.vercel.app/) 也能截图了。还能截长图、钉图、录 GIF。
+才过了半天，我做的 [PimTap](https://pimtap-website.vercel.app/) 就能截图、钉图、截长图、录 GIF 了。
 
-最让我感慨的是，**我根本不懂 Swift。做这个 App 的整个过程，我连一行代码都没看过。**
+我根本不懂 Swift。整个开发过程，我连一行代码都没看过。
 
 <!-- more -->
 
