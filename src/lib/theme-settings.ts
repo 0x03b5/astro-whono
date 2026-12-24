@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { site as legacySite } from '../../site.config.mjs';
+import { DEFAULT_FOOTER_COPYRIGHT } from './footer';
 import { asThemeFontIdForRole, type ThemeFontId } from './fonts/registry';
 import {
   getHeroImageLocalFilePath,
@@ -434,7 +435,6 @@ const LEGACY_ABOUT_TITLE = '关于';
 const LEGACY_QUOTE = 'Every note a drop, together a sea.';
 const LEGACY_FOOTER_START_YEAR = 2025;
 const LEGACY_FOOTER_SHOW_CURRENT_YEAR = true;
-const LEGACY_FOOTER_COPYRIGHT = 'Power by ZephyrCICD';
 const DEFAULT_PRESET_SOCIAL_ORDER: SiteSocialPresetOrder = {
   github: 1,
   x: 2,
@@ -491,7 +491,7 @@ const DEFAULT_SITE: SiteSettings = {
   footer: {
     startYear: LEGACY_FOOTER_START_YEAR,
     showCurrentYear: LEGACY_FOOTER_SHOW_CURRENT_YEAR,
-    copyright: LEGACY_FOOTER_COPYRIGHT
+    copyright: DEFAULT_FOOTER_COPYRIGHT
   },
   adminOverview: {
     publicVisible: true,
@@ -1215,7 +1215,7 @@ export const getThemeSettings = (): ThemeSettingsResolved => {
   );
   const footerCopyright = resolveValue(
     asNonEmptyString(siteFooterJson?.copyright),
-    LEGACY_FOOTER_COPYRIGHT,
+    DEFAULT_FOOTER_COPYRIGHT,
     DEFAULT_SITE.footer.copyright
   );
   const footerStartYear = resolveValue(

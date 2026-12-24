@@ -10,6 +10,7 @@ import type {
   TypographyRole,
   TypographySettings
 } from '@/lib/theme-settings';
+import { DEFAULT_FOOTER_COPYRIGHT, formatFooterYears } from '@/lib/footer';
 import { normalizeHeroImageSrc as normalizeHeroImageSrcValue, normalizeSiteFaviconPath, type SiteFaviconSlot } from '@/utils/format';
 import {
   ADMIN_ARTICLE_META_DATE_LABEL_DEFAULT,
@@ -423,10 +424,8 @@ export const createFormCodec = ({
   const getFooterPreviewText = (): string => {
     const startYear = parseInteger(inputSiteFooterStartYear.value);
     const showCurrentYear = Boolean(inputSiteFooterShowCurrentYear.checked);
-    const yearRange = showCurrentYear && startYear && startYear < footerStartYearMax
-      ? `${startYear}-${footerStartYearMax}`
-      : String(startYear || footerStartYearMax);
-    const copyright = inputSiteFooterCopyright.value.trim() || 'Power by ZephyrCICD';
+    const yearRange = formatFooterYears(startYear || footerStartYearMax, showCurrentYear, footerStartYearMax);
+    const copyright = inputSiteFooterCopyright.value.trim() || DEFAULT_FOOTER_COPYRIGHT;
     return `© ${yearRange} ${copyright}`;
   };
 

@@ -4,6 +4,7 @@ import AdminIcon from './AdminIcon.astro';
 import AdminSettingSwitch from './AdminSettingSwitch.astro';
 import AdminSiteSocialSection from './AdminSiteSocialSection.astro';
 import { ADMIN_OVERVIEW_HIDDEN_MESSAGE_MAX_LENGTH } from '../../lib/admin-console/theme-shared';
+import { DEFAULT_FOOTER_COPYRIGHT, getFooterEndYear } from '../../lib/footer';
 
 interface Props {
   footerStartYearMin: number;
@@ -12,6 +13,7 @@ interface Props {
 }
 
 const { footerStartYearMin, footerStartYearMax, socialCustomLimit } = Astro.props;
+const footerEndYear = getFooterEndYear(footerStartYearMax);
 ---
 
 <fieldset class="admin-section">
@@ -68,12 +70,12 @@ const { footerStartYearMin, footerStartYearMax, socialCustomLimit } = Astro.prop
       </label>
     </div>
     <AdminSettingSwitch id="site-footer-show-current-year" checked>
-      在起始年份后追加当前年份
-      <Fragment slot="description">开启后显示为“起始年份-{footerStartYearMax}”，每年自动更新。</Fragment>
+      在起始年份后追加结束年份
+      <Fragment slot="description">开启后显示为“起始年份-{footerEndYear}”，每年构建时自动更新。</Fragment>
     </AdminSettingSwitch>
     <p id="site-footer-preview" class="admin-help admin-preview">
       <span class="admin-preview__label">预览</span>
-      <span id="site-footer-preview-value" class="admin-preview__value">© {footerStartYearMax} Power by ZephyrCICD</span>
+      <span id="site-footer-preview-value" class="admin-preview__value">© {footerEndYear} {DEFAULT_FOOTER_COPYRIGHT}</span>
     </p>
   </div>
 
